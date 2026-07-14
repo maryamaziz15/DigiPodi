@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tickets Booking</title>
+</head>
+<style>
+
+    body{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        background-color: #f0f0f0;
+    }
+    h1{
+        color: red;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        width: 20%;
+        height: 70%;
+        padding: 20px;
+        background-color:rgb(255, 195, 195);
+        border-radius: 10px;
+    }
+    button{
+        background-color:black;
+        color: white;
+        border: none;
+        padding: 10px;
+        width: 30%;
+    }
+</style>
+<body>
+
+    <h1>Book your Tickets</h1>
+    <form>
+        <label for="">Name</label>
+        <input type="text"><br> 
+
+        <label for="">Email</label>
+        <input type="email"><br> 
+
+        <label for="" placeholder="Select Movie">Movie Name</label>
+        <select placeholder="Select Movie">
+            <option value="" selected hidden>Select a movie</option>
+            <option>Conjuring:The Last Rites</option>
+            <option>Avengers</option>
+            <option>Spider-Man</option>
+            <option>Iron Man</option>
+            <option>The Nun</option>
+        </select><br>
+
+        <label for="">Show Time</label>
+        <input type="time"><br> 
+
+        <label for="">Date</label>
+        <input type="date"><br>
+
+        <label for="">Number of Tickets</label>
+        <input type="number"><br>
+
+        <button type="submit">Book Now</button>
+    </form>
+    
+</body>
+</html>
